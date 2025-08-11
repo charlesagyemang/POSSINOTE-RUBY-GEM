@@ -5,7 +5,7 @@ Gem::Specification.new do |spec|
   spec.email         = ["support@possitech.net"]
   spec.summary       = "Official Ruby SDK for PossiNote API"
   spec.description   = "A comprehensive Ruby SDK for sending SMS, emails, and scheduling messages via the PossiNote API"
-  spec.homepage      = "https://github.com/possitech/possinote-ruby"
+  spec.homepage      = "https://github.com/charlesagyemang/POSSINOTE-RUBY-GEM"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.6.0"
 
@@ -21,8 +21,9 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "rubocop", "~> 1.50"
 
   spec.metadata = {
-    "source_code_uri" => "https://github.com/possitech/possinote-ruby",
-    "changelog_uri" => "https://github.com/possitech/possinote-ruby/blob/main/CHANGELOG.md",
-    "bug_tracker_uri" => "https://github.com/possitech/possinote-ruby/issues"
+    "source_code_uri" => "https://github.com/charlesagyemang/POSSINOTE-RUBY-GEM",
+    "changelog_uri" => "https://github.com/charlesagyemang/POSSINOTE-RUBY-GEM/blob/main/CHANGELOG.md",
+    "bug_tracker_uri" => "https://github.com/charlesagyemang/POSSINOTE-RUBY-GEM/issues",
+    "documentation_uri" => "https://github.com/charlesagyemang/POSSINOTE-RUBY-GEM"
   }
 end
